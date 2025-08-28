@@ -12,7 +12,7 @@ export default function Home() {
 
   async function buscaDados() {
     try {
-      const response = await api.get('finance?key=5837b8f1');
+      const response = await api.get('finance?key=b36e5eb0');
       const resultados = response.data.results;
 
       setDolar(resultados.currencies.USD.buy);

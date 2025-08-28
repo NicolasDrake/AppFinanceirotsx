@@ -32,8 +32,8 @@ const styles = StyleSheet.create({
         fontSize:20
     },
     imagem:{
-        width:80,
-        height:80,
+        width:70,
+        height:70,
     },
     images:{
         flexDirection:'row',
