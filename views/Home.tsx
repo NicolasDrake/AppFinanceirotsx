@@ -32,7 +32,7 @@ export default function Home() {
 
   return (
     <View style={styles.bloco}>
-      <Image source={require('../assets/sla.jpg')} style={styles.logo} />
+      <Image source={require('../assets/iconmoney.jpg')} style={styles.logo} />
 
       <Text style={styles.text}>Aplicativo Financeiro</Text>
       <Text style={styles.Texto}>Seja Bem Vindo</Text>
